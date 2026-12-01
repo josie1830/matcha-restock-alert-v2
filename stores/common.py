@@ -53,6 +53,8 @@ class Item:
             "Enshuryu School Favored Matcha Hatsu no Mori": "初之森｜初の森",
             "Enshuryu School Favored Matcha Ichigen no Shiro": "一玄之白｜一玄の白",
             "Gabaron Matcha": "Gabaron 抹茶｜ガバロン抹茶",
+            "Matcha Obukucha": "大福茶｜大福茶",
+            "Matcha Obukucha (GOLD)": "大福茶（金）｜大福茶（金）",
             "Low Caffeine Matcha": "低咖啡因抹茶｜低カフェイン抹茶",
             "Matcha Soda": "抹茶蘇打｜抹茶ソーダ",
             "Matcha for cold water Awaraku": "泡樂｜泡楽",
